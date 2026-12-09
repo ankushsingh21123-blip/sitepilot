@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SitePilot - client sites, AI chat and automations</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">Site<span>Pilot</span></div>
+  <p class="tag">Agency demo: capture leads with an AI-style chat widget, score them, and run automations.</p>
+</header>
+
+<main class="grid">
+  <section class="panel">
+    <h2>1. Bot setup</h2>
+    <label>Agency name
+      <input id="agency" value="Auraa Media Studio" />
+    </label>
+    <label>Hot lead threshold <output id="thOut">60</output>
+      <input id="threshold" type="range" min="20" max="95" step="5" value="60" />
+    </label>
+    <h3>Qualifying questions</h3>
+    <ul id="qList" class="qlist"></ul>
+    <button id="reset" class="ghost">Reset demo data</button>
+  </section>
+
+  <section class="panel chat">
+    <h2>2. Live widget preview</h2>
+    <div id="thread" class="thread" aria-live="polite"></div>
+    <form id="chatForm" class="composer">
+      <input id="msg" placeholder="Type a visitor reply..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+    <p class="hint">Try: "need a chatbot for our clinic" / "60k" / "asap" / "ops@clinic.in"</p>
+  </section>
+
+  <section class="panel">
+    <h2>3. Leads + automations</h2>
+    <div id="leads" class="leads"></div>
+    <h3>Automation log</h3>
+    <ul id="log" class="log"></ul>
+  </section>
+</main>
+
+<footer class="foot">SitePilot demo &middot; static site, data stays in your browser</footer>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
